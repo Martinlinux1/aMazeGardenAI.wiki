@@ -1,0 +1,4 @@
+# This is AI application for aMazeGarden project.
+
+aMazeGarden is the gardening solution for home gardens. Are you dissatisfied with crops from your local shop? Are they old and without taste? Well, lots of people are. So they decide thee solution for this problem is to create their own garden. But nowadays there aren't many people who have time to care for their garden. So most of these gardeners end up gardening really quickly and they are forced to buy non-fresh vegetables from their local store. 
+And aMazeGarden is solution for this problem. It automatically waters every plant of your garden, so no plant ends up dry or overwatered. You can also connect to your garden via a web page and control your garden remotely. And the garden doesn't need to be connected to WiFi. 
